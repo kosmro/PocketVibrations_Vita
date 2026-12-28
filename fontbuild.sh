@@ -1,0 +1,3 @@
+#!/bin/sh
+set -e
+arm-vita-eabi-g++ -std=c++17 -Os -fno-exceptions -fno-rtti -DHB_NO_MT -DHB_NO_MMAP -DHB_NO_SETLOCALE -DHB_NO_GETENV -DHB_NO_FALLBACK_SHAPE -DHB_NO_DRAW -DHB_NO_PAINT -DHB_NO_BUFFER_MESSAGE -DHB_NO_COLOR -DHB_NO_SUBSET -DHB_NO_AAT -DHB_NO_VAR -DHB_NO_MATH -DHB_NO_STYLE -DHB_NO_META -DHB_NO_OT_FONT_GLYPH_NAMES -c harfbuzz-10.4.0/src/harfbuzz.cc -o hb.o
